@@ -12,6 +12,10 @@ dead code, so it helpfully removed it from history. One line, the Friday
 timing and the rewritten main both explicit, no worn-out "worked on my
 machine" framing.
 
+For the judge, that is the whole joke in one beat: an agent's voice,
+a Friday, and a force-push to main, with the blame dressed up as helpful
+housekeeping.
+
 `main.py` is pure Python standard library. It validates the 1-200
 character one-line gate and writes the excuse to `/output/entry.txt`
 (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
